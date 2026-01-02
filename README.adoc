@@ -1,7 +1,7 @@
 [width="100%",cols="7%,66%,27%",options="header",]
 |===
 
-|Branch
+|Branch_edited
 |https://github.com/cppalliance/beast2/tree/master[`master`]
 |https://github.com/cppalliance/beast2/tree/develop[`develop`]
 
